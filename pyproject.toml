@@ -1,0 +1,11 @@
+[project]
+name = "product-search-ltr"
+version = "0.1.0"
+description = "E-commerce product search: BM25 + char n-gram + LSA retrieval, query classification, LambdaMART re-ranking"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120

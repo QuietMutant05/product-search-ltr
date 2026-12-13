@@ -1,0 +1,8 @@
+seed: 42
+data_dir: data
+artifact_dir: artifacts
+save_artifacts: true
+folds: 5
+n_jobs: 2
+engine: {k_bm25: 100, k_char: 100, k_dense: 50, lsa_dim: 256}
+ranker: {}

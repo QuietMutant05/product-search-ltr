@@ -1,0 +1,63 @@
+{
+  "dataset": {
+    "products": 42994,
+    "queries": 480,
+    "judgements": 231873
+  },
+  "protocol": "NDCG@10 with gains Exact=2, Partial=1 (2^g-1), unjudged=0; re-ranker scored with 5-fold query-level CV",
+  "avg_candidates_per_query": 172.81041666666667,
+  "query_classifier": {
+    "queries": 468,
+    "top1_acc": 0.6923076923076923,
+    "top5_acc": 0.9188034188034188,
+    "n_classes": 860
+  },
+  "results": {
+    "bm25": {
+      "NDCG@10": 0.7073400262827961,
+      "MRR@10(exact)": 0.5929489087301588,
+      "Recall@100(exact)": 0.6744546440423224,
+      "Recall@100(exact+partial)": 0.3962372678429192
+    },
+    "char": {
+      "NDCG@10": 0.6401151019898187,
+      "MRR@10(exact)": 0.49422619047619054,
+      "Recall@100(exact)": 0.5814631499091661,
+      "Recall@100(exact+partial)": 0.37143342020428083
+    },
+    "dense": {
+      "NDCG@10": 0.5607159467028979,
+      "MRR@10(exact)": 0.3326612103174603,
+      "Recall@100(exact)": 0.4593613790697954,
+      "Recall@100(exact+partial)": 0.35190813298387047
+    },
+    "bm25_name_only": {
+      "NDCG@10": 0.6639241351596054,
+      "MRR@10(exact)": 0.5067931547619047,
+      "Recall@100(exact)": 0.5842522477571095,
+      "Recall@100(exact+partial)": 0.3847209191303971
+    },
+    "rrf_hybrid": {
+      "NDCG@10": 0.7115592366434738,
+      "MRR@10(exact)": 0.501178902116402,
+      "Recall@100(exact)": 0.6748493634327982,
+      "Recall@100(exact+partial)": 0.4189351044398003
+    },
+    "lambdamart_rerank": {
+      "NDCG@10": 0.7595911700284177,
+      "MRR@10(exact)": 0.5844419642857144,
+      "Recall@100(exact)": 0.6819890270591091,
+      "Recall@100(exact+partial)": 0.43107926843532135,
+      "NDCG@10_fold_std": 0.02905402452932411
+    }
+  },
+  "ablation_ndcg@10": {
+    "no_query_classifier": 0.7610479655024773,
+    "no_field_bm25": 0.7508054918457621,
+    "no_title_match": 0.7578315327960109,
+    "no_popularity": 0.7581699730755757
+  },
+  "queries_improved": 214,
+  "queries_hurt": 110,
+  "runtime_sec": 836.0
+}
